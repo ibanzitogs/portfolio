@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Ivan Albernaz. Soluções para automação, documentos e integração de ferramentas, com desenvolvimento assistido por IA.">
+  <meta name="theme-color" content="#101621">
+  <title>Ivan Albernaz | Portfólio profissional</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="projetos.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topo" id="inicio">
+    <nav class="largura navegacao" aria-label="Navegação principal">
+      <a class="marca" href="#inicio"><span aria-hidden="true">IA</span> Ivan Albernaz</a>
+      <div class="nav-links">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="largura abertura" aria-labelledby="titulo">
+      <div>
+        <p class="posicionamento">Automação de processos | Desenvolvimento de soluções com IA | Tecnologia</p>
+        <h1 id="titulo">Soluções para o<br class="quebra"> trabalho cotidiano<span>.</span></h1>
+        <p class="introducao">Desenvolvo aplicações para reduzir tarefas repetitivas, organizar documentos e conectar ferramentas. Minha atuação vai da definição do problema à validação dos fluxos, com assistência de IA.</p>
+        <a class="principal" href="#projetos">Explorar projetos <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="fluxo" aria-labelledby="fluxo-titulo">
+        <h2 id="fluxo-titulo">Como trabalho</h2>
+        <ol>
+          <li><strong>Entendo a necessidade</strong><small>Requisitos e rotina de quem vai usar</small></li>
+          <li><strong>Desenho o fluxo</strong><small>Funcionalidades e protótipos</small></li>
+          <li><strong>Testo e refino</strong><small>Cenários práticos e revisão da entrega</small></li>
+        </ol>
+      </aside>
+    </section>
+
+    <section class="projetos" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="largura conteudo-projetos">
+        <div class="cabecalho">
+          <h2 id="projetos-titulo">Projetos</h2>
+          <p>Ferramentas de desktop e web para organizar, consultar e processar informações.</p>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar projetos" hidden>
+          <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filtro="documentos" aria-pressed="false">Documentos</button>
+          <button type="button" data-filtro="automacao" aria-pressed="false">Automação</button>
+          <button type="button" data-filtro="sistemas" aria-pressed="false">Sistemas</button>
+        </div>
+        <p class="somente-leitor" id="estado-filtro" role="status"></p>
+
+        <div class="destaques" id="destaques">
+          <article class="destaque" data-categoria="documentos">
+            <div class="destaque-texto">
+              <p class="categoria">Documentos e armazenamento</p>
+              <h3>PassDocs</h3>
+              <p>Triagem visual de arquivos no Windows. A pessoa escolhe uma pasta, confere as prévias e decide o que manter ou marcar para revisão.</p>
+            </div>
+          </article>
+          <article class="destaque" data-categoria="automacao">
+            <div class="destaque-texto">
+              <p class="categoria">Produtividade</p>
+              <h3>Snippets</h3>
+              <p>Aplicativo desktop com atalhos para copiar textos reutilizáveis. Reúne perfis pessoais e oferece um fluxo de sincronização de textos de equipe via Google Drive.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="catalogo" id="catalogo">
+          <article data-categoria="documentos">
+            <p class="categoria">Documentos</p>
+            <h3>SIPI</h3>
+            <p>Ferramenta para extrair páginas de um PDF e converter páginas em imagens.</p>
+          </article>
+          <article data-categoria="documentos">
+            <p class="categoria">Documentos</p>
+            <h3>IPS</h3>
+            <p>Processamento de PDFs em lote, com regras de compactação para buscar o tamanho desejado.</p>
+          </article>
+          <article data-categoria="sistemas">
+            <p class="categoria">Integração de sistemas</p>
+            <h3>PeopleDesk</h3>
+            <p>Protótipo de aplicativo desktop que reúne consultas a um sistema web existente em uma interface própria.</p>
+          </article>
+          <article data-categoria="sistemas">
+            <p class="categoria">Comunicação</p>
+            <h3>Pulse</h3>
+            <p>Aplicativo de comunicação em tempo real com chamadas entre dispositivos, chat e compartilhamento.</p>
+          </article>
+          <article data-categoria="automacao">
+            <p class="categoria">Automação</p>
+            <h3>Envio de documentos</h3>
+            <p>Automação de tarefas no navegador a partir de uma planilha, com acompanhamento da execução por registro.</p>
+          </article>
+          <article data-categoria="sistemas">
+            <p class="categoria">Educação</p>
+            <h3>Plataforma de cursos</h3>
+            <p>Organização de módulos, vídeos e materiais, com permissões de acesso e acompanhamento de aulas assistidas.</p>
+          </article>
+          <article data-categoria="automacao">
+            <p class="categoria">Automação</p>
+            <h3>Alertas de prazos</h3>
+            <p>Automação de notificações por e-mail a partir de datas em planilhas, com configuração dos envios.</p>
+          </article>
+          <article data-categoria="sistemas">
+            <p class="categoria">Navegador</p>
+            <h3>Controles para imagens</h3>
+            <p>Extensão de navegador com controles de zoom e rotação para imagens abertas diretamente em uma aba.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="largura sobre" id="sobre" aria-labelledby="sobre-titulo">
+      <h2 id="sobre-titulo">Sobre mim</h2>
+      <div>
+        <p>Sou Ivan Albernaz, de Chapecó, SC. Minha experiência como assistente administrativo me colocou perto de problemas que encontro no dia a dia das equipes e que posso ajudar a resolver com tecnologia.</p>
+        <p>Faço o levantamento de requisitos, planejo as funcionalidades e oriento o desenvolvimento com assistência de IA. Testo os fluxos, reviso os resultados e refino a solução a partir do que observo em uso.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="largura rodape"><span>Ivan Albernaz</span><a href="#inicio">Voltar ao início ↑</a></div>
+  </footer>
+</body>
+</html>
+
+
+
+
