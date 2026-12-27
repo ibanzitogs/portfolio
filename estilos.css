@@ -304,4 +304,4 @@ dialog::backdrop { background: #040411dc; backdrop-filter: blur(8px) }
 body,
 button,a,.foto,.sidc-video,.sidc-progress,[role="button"] { cursor: url("media/cursor-sidc.png") 8 8, auto }
 .claro body,
-.claro button,.claro a,.claro .foto,.claro .sidc-video,.claro .sidc-progress,.claro [role="button"] { cursor: url("media/cursor-sidc-claro.png") 12 13, auto }
+.claro button,.claro a,.claro .foto,.claro .sidc-video,.claro .sidc-progress,.claro [role="button"] { cursor: url("media/cursor-sidc.png") 8 8, auto }
