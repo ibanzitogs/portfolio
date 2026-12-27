@@ -16,13 +16,10 @@ function setTheme(light) {
   theme.setAttribute("aria-label", light ? "Ativar tema escuro" : "Ativar tema claro");
   document.querySelector('meta[name="theme-color"]').content = light ? "#f7f8ff" : "#0a0b13";
 }
-try {
-  setTheme(localStorage.getItem("tema-ivan") === "claro");
-} catch { setTheme(false); }
+setTheme(false);
 theme.addEventListener("click", () => {
   setTheme(!root.classList.contains("claro"));
-  try { localStorage.setItem("tema-ivan", root.classList.contains("claro") ? "claro" : "escuro"); }
-  catch { /* O tema também funciona quando o armazenamento local está bloqueado. */ }
+  
 });
 
 hero.addEventListener("pointermove", event => {
