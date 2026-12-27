@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="face" x1=".1" y1=".1" x2=".87" y2=".94">
+      <stop stop-color="#171747"/><stop offset=".4" stop-color="#3e35ac"/><stop offset=".76" stop-color="#7565e8"/><stop offset="1" stop-color="#b2aaff"/>
+    </linearGradient>
+    <linearGradient id="side">
+      <stop stop-color="#a197ff"/><stop offset=".035" stop-color="#5e4ce4"/><stop offset=".13" stop-color="#211d75"/><stop offset=".4" stop-color="#4532be"/><stop offset=".47" stop-color="#8871ff"/><stop offset=".5" stop-color="#f5e8ff"/><stop offset=".535" stop-color="#9081ff"/><stop offset=".78" stop-color="#332bb1"/><stop offset=".95" stop-color="#21156e"/><stop offset="1" stop-color="#938eff"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".9" y2=".25">
+      <stop stop-color="#7772ff"/><stop offset=".32" stop-color="#e8edff"/><stop offset=".6" stop-color="#9283ff"/><stop offset="1" stop-color="#e8dfff"/>
+    </linearGradient>
+    <radialGradient id="pool">
+      <stop stop-color="#a19aff"/><stop offset=".42" stop-color="#623eff"/><stop offset=".85" stop-color="#372a92"/><stop offset="1" stop-color="#151839"/>
+    </radialGradient>
+    <radialGradient id="bloom">
+      <stop stop-color="#6d4dff" stop-opacity=".65"/><stop offset="1" stop-color="#4f37ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tile" x2=".2" y2="1">
+      <stop stop-color="#302d66"/><stop offset="1" stop-color="#171634"/>
+    </linearGradient>
+    <radialGradient id="fade"><stop offset=".3" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="edge"><ellipse cx="400" cy="250" rx="405" ry="245" fill="url(#fade)"/></mask>
+    <filter id="halo" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="light" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <pattern id="grid" width="82" height="44" patternUnits="userSpaceOnUse">
+      <path d="M0 0 82 44M82 0 0 44" stroke="#8c8fff" stroke-opacity=".25" stroke-width=".8"/>
+      <circle cx="41" cy="22" r="1.45" fill="#acaaff" opacity=".55"/>
+    </pattern>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".8" fill="#eeeaff" opacity=".5"/></pattern>
+    <path id="plate" d="M-167 -12 -24 -88Q0 -100 24 -88L167 -12Q189 0 167 12L24 88Q0 100 -24 88L-167 12Q-189 0 -167 -12Z"/>
+    <g id="base">
+      <use xlink:href="#plate" y="20" stroke="#7361ff" stroke-width="7" filter="url(#halo)"/>
+      <path d="M-178 0V20Q-178 26 -167 32L-24 108Q0 120 24 108L167 32Q178 26 178 20V0Z" fill="url(#side)" stroke="#968cff"/>
+      <use xlink:href="#plate" y="17" stroke="#c2bfff" opacity=".6"/>
+      <use xlink:href="#plate" y="12" stroke="#867fff" opacity=".6"/>
+      <use xlink:href="#plate" fill="url(#pool)" stroke="url(#rim)" stroke-width="1.6"/>
+      <use xlink:href="#plate" transform="scale(.93)" stroke="#9183fc"/>
+      <use xlink:href="#plate" transform="scale(.8)" stroke="#c4acff" stroke-width="2"/>
+      <use xlink:href="#plate" transform="scale(.9)" fill="url(#dots)"/>
+      <path d="m-158 25 53 28m211 0 54 -29" stroke="#dce0ff" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 6"/>
+    </g>
+    <g id="socket">
+      <rect x="-32" y="-29" width="64" height="64" rx="18" fill="#110e2c" stroke="#52459e"/>
+      <rect x="-32" y="-32" width="64" height="64" rx="18" fill="url(#tile)" stroke="#8880e7" stroke-width="1.3"/>
+      <rect x="-29" y="-29" width="58" height="58" rx="15" stroke="#bfc1ff" stroke-opacity=".15"/>
+    </g>
+    <g id="point">
+      <circle r="8" fill="#7555ff" filter="url(#halo)"/><circle r="4" fill="#c4baff" filter="url(#light)"/><circle r="2.7" fill="#efebff"/>
+    </g>
+    <path id="wires" d="M275 215 184 166H116L8 108M261 265 188 226H130L16 288M277 278 146 348H16M305 320 218 366H157L26 436M342 358 244 411H180L58 480M465 324 569 380H683L800 442M505 292 579 332H644L800 249M526 268 633 211H701L800 157M502 217 628 150V111L758 42M473 180 576 125V82L720 6M305 172 245 140V91L94 10"/>
+    <g id="flow" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-47 20H-33Q-20 20 -20 7V-11Q-20 -24 -7 -24H29M-20 1Q-20 27 5 27H38"/>
+      <rect x="-75" y="6" width="28" height="28" rx="7"/><rect x="29" y="-38" width="28" height="28" rx="7"/><rect x="38" y="13" width="28" height="28" rx="7"/>
+    </g>
+  </defs>
+  <g mask="url(#edge)">
+    <rect width="800" height="500" fill="url(#grid)"/>
+    <use xlink:href="#wires" stroke="#594dbe" stroke-width="1.6"/>
+    <use xlink:href="#wires" stroke="#b5a8ff" stroke-width="1.6" stroke-dasharray="26 84"/>
+  </g>
+  <ellipse cx="400" cy="264" rx="308" ry="208" fill="url(#bloom)"/>
+  <g transform="translate(400 300)"><use xlink:href="#base" opacity=".83"/></g>
+  <g transform="translate(400 238)"><use xlink:href="#base"/></g>
+  <g transform="translate(400 176)">
+    <use xlink:href="#base"/>
+    <use xlink:href="#plate" fill="url(#face)" stroke="url(#rim)" stroke-width="2"/>
+    <use xlink:href="#plate" transform="scale(.93)" stroke="#d8caff" opacity=".58"/>
+    <use xlink:href="#plate" transform="scale(.895)" fill="url(#dots)" opacity=".32"/>
+    <g transform="matrix(1 -.53 1 .53 0 0)">
+      <use xlink:href="#flow" filter="url(#halo)" opacity=".72"/>
+      <use xlink:href="#flow"/>
+    </g>
+  </g>
+  <g stroke="#d6d6ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(159 151) rotate(-9)"><use xlink:href="#socket"/><path d="m-10 -8 -9 8 9 8m20 -16 9 8 -9 8M4 -15 -4 15"/></g>
+    <g transform="translate(634 122) rotate(10)"><use xlink:href="#socket"/><ellipse cy="-10" rx="14" ry="6"/><path d="M-14 -10V11a14 6 0 0 0 28 0V-10M-14 0a14 6 0 0 0 28 0"/></g>
+    <g transform="translate(657 343) rotate(8)"><use xlink:href="#socket"/><path d="M4 -18 -13 3H-2L-4 18 13 -3H2Z"/></g>
+    <g transform="translate(158 360) rotate(-8)"><use xlink:href="#socket"/><path d="M-10 -16H4L13 -7V16H-10ZM4 -16V-7H13M-4 1H7M-4 7H4"/></g>
+  </g>
+  <use xlink:href="#point" x="202" y="176"/>
+  <use xlink:href="#point" x="188" y="226"/>
+  <use xlink:href="#point" x="104" y="240"/>
+  <use xlink:href="#point" x="243" y="296"/>
+  <use xlink:href="#point" x="218" y="366"/>
+  <use xlink:href="#point" x="297" y="382"/>
+  <use xlink:href="#point" x="569" y="380"/>
+  <use xlink:href="#point" x="592" y="332"/>
+  <use xlink:href="#point" x="613" y="222"/>
+  <use xlink:href="#point" x="565" y="183"/>
+  <use xlink:href="#point" x="576" y="104"/>
+  <use xlink:href="#point" x="245" y="108"/>
+  <use xlink:href="#point" x="481" y="71"/>
+  <use xlink:href="#point" x="324" y="97"/>
+  <use xlink:href="#point" x="708" y="253"/>
+  <use xlink:href="#point" x="366" y="432"/>
+  <use xlink:href="#point" x="463" y="390"/>
+  <use xlink:href="#point" x="259" y="340"/>
+  <use xlink:href="#point" x="528" y="139"/>
+  <use xlink:href="#point" x="712" y="365"/>
+  <use xlink:href="#point" x="83" y="310"/>
+  <use xlink:href="#point" x="306" y="199"/>
+  <use xlink:href="#point" x="486" y="287"/>
+  <use xlink:href="#point" x="560" y="252"/>
+</svg>
